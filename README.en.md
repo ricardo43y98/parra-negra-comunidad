@@ -1,5 +1,7 @@
 # Parra Negra · Verifiable business rules for small businesses
 
+[Financial transparency and English summary](TRANSPARENCIA.md#english-summary) · [Ask for a review](https://github.com/ricardo43y98/parra-negra-comunidad/issues/new/choose)
+
 [Español](README.md) · [Contribute a case](https://github.com/ricardo43y98/parra-negra-comunidad/issues/new/choose) · [Examples in Spanish](CASOS.md)
 
 Building an AI-assisted ERP, a business rules engine or a specification-driven alternative to custom software? Join our research into reusable business rules, formal verification, requirements elicitation, process discovery and human procedures for small businesses.

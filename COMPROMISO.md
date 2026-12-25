@@ -1,5 +1,7 @@
 # Hosting al costo y límite de remuneración del fundador
 
+[Cómo revisar el 2%](TRANSPARENCIA.md) · [Gobernanza propuesta](GOBERNANZA.md) · [Plantilla de rendición](INFORME.md)
+
 Queremos que cada mejora beneficie a más pymes y a la comunidad que la hizo posible. Nuestro compromiso de márgenes bajos se concreta en cobrar el hosting al costo, sin añadir una utilidad para repartir. Aspiramos a una organización sin fines de lucro. No afirmamos que ya se haya constituido ni que exista un servicio comercial activo.
 
 ## Qué integra el costo

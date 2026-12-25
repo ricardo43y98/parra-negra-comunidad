@@ -1,5 +1,7 @@
 # Parra Negra · Reglas de negocio verificables para pymes
 
+[Transparencia económica](TRANSPARENCIA.md) · [Cómo objetar una decisión](GOBERNANZA.md) · [Ejemplo ficticio del 2%](EJEMPLO.md)
+
 [English](README.en.md) · [Cómo aportar](CONTRIBUTING.md) · [Casos abiertos](CASOS.md) · [Compromiso económico](COMPROMISO.md)
 
 **¿Estás diseñando un ERP con IA, un motor de reglas o una alternativa a desarrollar el mismo proceso empresarial una y otra vez?** Queremos trabajar contigo. En Parra Negra investigamos cómo transformar el conocimiento de quienes operan pequeñas empresas en especificaciones revisables, protocolos humanos y software sustituible.
