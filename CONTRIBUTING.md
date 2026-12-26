@@ -1,5 +1,7 @@
 # Tu primer aporte
 
+Si representas a un proveedor, lee [Divulgación selectiva](PROVEEDORES.md). Describe un resultado observable con datos inventados. Si incluso el resultado revela un secreto, omite ese caso. No hay recepción confidencial habilitada.
+
 Puedes participar en español o inglés sin saber programar. [Busca el tema](https://github.com/ricardo43y98/parra-negra-comunidad/issues) y comenta en el hilo relacionado. Si falta, [abre una propuesta](https://github.com/ricardo43y98/parra-negra-comunidad/issues/new/choose). Un caso de tres líneas basta para empezar.
 
 1. Cuenta qué pasó en un negocio ficticio y qué resultado esperabas.

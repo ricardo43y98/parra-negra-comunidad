@@ -1,5 +1,7 @@
 # Parra Negra · Verifiable business rules for small businesses
 
+**Building proprietary software?** [Describe a capability without revealing your implementation](PROVEEDORES.md#english-summary). Independent products and cases where the customer should stay with their current provider are welcome.
+
 [Financial transparency and English summary](TRANSPARENCIA.md#english-summary) · [Ask for a review](https://github.com/ricardo43y98/parra-negra-comunidad/issues/new/choose)
 
 [Español](README.md) · [Contribute a case](https://github.com/ricardo43y98/parra-negra-comunidad/issues/new/choose) · [Examples in Spanish](CASOS.md)

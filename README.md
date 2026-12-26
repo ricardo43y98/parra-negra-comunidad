@@ -1,5 +1,7 @@
 # Parra Negra · Reglas de negocio verificables para pymes
 
+**¿Desarrollas software privado?** [Propón un caso sin revelar tu lógica interna](PROVEEDORES.md). También nos interesan soluciones independientes del ERP y situaciones donde convenga mantener el software actual.
+
 [Transparencia económica](TRANSPARENCIA.md) · [Cómo objetar una decisión](GOBERNANZA.md) · [Ejemplo ficticio del 2%](EJEMPLO.md)
 
 [English](README.en.md) · [Cómo aportar](CONTRIBUTING.md) · [Casos abiertos](CASOS.md) · [Compromiso económico](COMPROMISO.md)
