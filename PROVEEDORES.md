@@ -26,8 +26,12 @@ Para discutirlo basta con explicar el resultado y la excepción. El algoritmo de
 
 Investigamos un ERP abierto, un consultor oficial de código cerrado y proveedores que compitan por hosting y soporte. Esta propuesta no modifica la [licencia vigente](LICENCIA.md), no concede derechos nuevos de hosting ni cambia el [compromiso económico](COMPROMISO.md).
 
+Nos comprometemos a definir, antes de cobrar, políticas que eviten incentivar migraciones por beneficio del consultor. Si el motivo es económico, exigiremos ahorro neto sustancial según el umbral acordado con el cliente, frente a quedarse o reconfigurar. Estudiamos una tarifa fija al proveedor por contacto calificado, único y autorizado por el cliente después de la recomendación. Se informaría antes de pedir autorización, sin depender de la venta ni alterar el orden. Una opción sin convenio puede ganar.
+
 ## English summary
 
 We welcome fictional cases from independent and proprietary software providers. Describe the observable outcome, assumptions and a counterexample. Keep algorithms, sensitive business rules, customer data and confidential evidence out of public Issues. There is no confidential intake, certification, paid program or commercial listing today.
 
 We propose equal criteria for all providers, including the option to stay with the current one. Missing evidence means an open question. Private evaluation would require explicit permission and separate controls against reuse for development or AI training. Opening the ERP and enabling third-party hosting remain proposals. Existing licensing and financial commitments are unchanged.
+
+Before charging, we commit to defining safeguards against financially biased switches. Cost-driven switches must clear the customer's agreed net savings threshold versus staying or reconfiguring. A fixed provider fee per unique qualified lead is under study. It would be disclosed before customer consent, after ranking, regardless of sale. Non-paying options can win.
